@@ -1,0 +1,119 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f6f7; /* gris claro exacto */
+    color: #111;
+}
+
+/* FAQ WRAPPER */
+.faq {
+    width: 100%;
+}
+
+/* HEADER BLANCO */
+.faq-header {
+    background-color: #ffffff;
+    text-align: center;
+    padding: 80px 20px 70px;
+}
+
+.faq-header h1 {
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.faq-header p {
+    font-size: 14px;
+    color: #666;
+}
+
+/* BODY GRIS */
+.faq-body {
+    padding: 80px 20px;
+}
+
+/* CONTENIDO */
+.faq-content {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* TITULOS */
+.faq-content h2 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+/* TEXTO */
+.faq-content p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #444;
+    margin-bottom: 20px;
+}
+
+/* LISTAS */
+.faq-content ol,
+.faq-content ul {
+    margin-left: 20px;
+    margin-bottom: 24px;
+}
+
+.faq-content li {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #444;
+    margin-bottom: 10px;
+}
+
+/* LINKS */
+a {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* DIVISOR */
+hr {
+    border: none;
+    border-top: 1px solid #e3e3e3;
+    margin: 50px 0;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+    .faq-header {
+        padding: 70px 16px 60px;
+    }
+
+    .faq-body {
+        padding: 70px 16px;
+    }
+}
+
+@media (max-width: 640px) {
+    .faq-header h1 {
+        font-size: 24px;
+    }
+
+    .faq-content h2 {
+        font-size: 16px;
+    }
+
+    .faq-content p,
+    .faq-content li {
+        font-size: 13px;
+    }
+}
